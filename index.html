@@ -409,12 +409,8 @@
         <h1>🌳 양평서종 파크골프장</h1>
 
         <div class="main-photo-container">
-         img {
-  width: 100%;
-  height: auto;       /* 가로폭에 맞춰 세로 비율 자동 조절 */
-  max-height: 300px;  /* 너무 커지는 걸 막고 싶다면 조절 (선택) */
-  object-fit: contain; /* 잘림 없이 사진 전체 표시 */
-}
+            <img src="seojong.jpg" id="park-img" alt="양평서종 파크골프장 전경" class="main-photo"
+                 onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='block';">
             <div id="photo-fallback" class="photo-fallback">
                 ⛳ 양평서종 파크골프장 (18홀)<br>
                 <span style="font-size:12px;">(seojong.jpg 파일을 같은 폴더에 두면 사진이 표시됩니다)</span>
@@ -1480,3 +1476,4 @@
     </script>
 </body>
 </html>
+
