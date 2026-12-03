@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>양평서종 파크골프장 스코어카드</title>
+    <title>양평 서종 파크골프장 스코어카드</title>
     <style>
         :root {
             --primary-color: #2e7d32;
@@ -406,13 +406,13 @@
 
     <!-- 1. 메인 화면 -->
     <div id="screen-main" class="screen active">
-        <h1>🌳 양평서종 파크골프장</h1>
+        <h1>🌳 양평 서종 파크골프장</h1>
 
         <div class="main-photo-container">
-            <img src="seojong.jpg" id="park-img" alt="양평서종 파크골프장 전경" class="main-photo"
+            <img src="seojong.jpg" id="park-img" alt="양평 서종 파크골프장 전경" class="main-photo"
                  onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='block';">
             <div id="photo-fallback" class="photo-fallback">
-                ⛳ 양평서종 파크골프장 (18홀)<br>
+                ⛳ 양평 서종 파크골프장 (18홀)<br>
                 <span style="font-size:12px;">(seojong.jpg 파일을 같은 폴더에 두면 사진이 표시됩니다)</span>
             </div>
         </div>
@@ -425,7 +425,7 @@
         </div>
 
         <div style="text-align:center; color:var(--sub-text); font-size:12px; margin-top:4px;">
-            Ver 14.6 (양평서종 실측 18홀 + 그림 카톡공유 완성본)
+            Ver 14.6 (양평 서종 실측 18홀 + 그림 카톡공유 완성본)
         </div>
     </div>
 
@@ -459,7 +459,7 @@
     <div id="screen-game" class="screen">
         <div class="top-bar">
             <button class="btn-nav" onclick="showScreen('screen-main')">🏠 홈</button>
-            <span style="font-weight:bold; font-size:15px; color:var(--primary-color);">양평서종 라운딩</span>
+            <span style="font-weight:bold; font-size:15px; color:var(--primary-color);">양평 서종 라운딩</span>
             <button class="btn-nav" onclick="showScoreboard()" style="background-color: var(--primary-color);">📋 스코어카드</button>
         </div>
 
@@ -592,7 +592,7 @@
             }
             if (!localStorage.getItem(STORAGE_KEY_TUTORIAL)) {
                 showAlertModal(
-                    "🎉 양평서종 파크골프장 앱 안내",
+                    "🎉 양평 서종 파크골프장 앱 안내",
                     "1. 샷건 출발 지원: 설정 화면에서 시작 홀을 고르면 해당 홀부터 순환하며, 연장(R2) 시에도 같은 순서로 자동 반복됩니다.\n\n2. 오타 방지 확정 버튼: +, - 입력 후 빨간색 [확정] 버튼을 눌러야 누계에 합산됩니다.\n\n3. 그림 카톡 공유: [카톡공유]를 누르면 성적표가 그림으로 생성되어 카카오톡 공유 창이 열리거나 그림을 저장할 수 있습니다.",
                     function() {
                         localStorage.setItem(STORAGE_KEY_TUTORIAL, 'true');
@@ -1362,7 +1362,7 @@
 
             const item = {
                 id: recordId,
-                parkName: "양평서종 파크골프장",
+                parkName: "양평 서종 파크골프장",
                 date: gameDate,
                 mode: currentMode,
                 roundCount: roundCount,
@@ -1413,7 +1413,7 @@
                 let headerHTML = `
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; border-bottom:1px solid var(--border-color); padding-bottom:6px; gap:4px;">
                     <span onclick="openPastScorecard(${g.id})" style="cursor:pointer; font-weight:bold; color:var(--accent-color); text-decoration:underline; font-size:14px; flex:1;">
-                        📅 ${g.date} [양평서종 ${g.mode}] 🔍
+                        📅 ${g.date} [양평 서종 ${g.mode}] 🔍
                     </span>
                     <button class="btn-kakao-small" onclick="shareHistoryRecord(${g.id})">카톡공유</button>
                     <button class="btn-delete-small" onclick="askDeleteHistory(${g.id})">삭제</button>
